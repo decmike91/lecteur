@@ -47,6 +47,7 @@ jobs:
         with:
           name: Lecteur-apk
           path: out/*.apk
+          retention-days: 1
 
       - name: Publier la version
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
